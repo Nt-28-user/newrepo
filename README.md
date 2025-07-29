@@ -1,2 +1,2 @@
 # newrepo
-new repo created
+new repo created by a beginner
